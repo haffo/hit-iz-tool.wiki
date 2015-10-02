@@ -1,5 +1,4 @@
-## Issue status overview
-
+### Here are the descriptions of the issue status
 1.	New Issue: Initial ticket created by initiator (Sandra/Rob/anyone)
 2.	Backlog: The issue will be fixed in next iterations.
 3.	To Do:  Issue to be fixed within current iteration.
