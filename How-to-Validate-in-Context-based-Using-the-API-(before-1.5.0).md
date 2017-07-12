@@ -1,3 +1,5 @@
+This API is for prior to 1.5.0 (included)
+
 The api documentation can be found at https://hl7v2-iz-r1.5-testing.nist.gov:8098/iztool/apidocs/swagger-ui.html 
 
 ## 1) Get the list of test cases
