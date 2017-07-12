@@ -1,4 +1,4 @@
-This API is for version <= 1.5.0
+This API is for prior to 1.5.0 (included)
 
 ### 1) Get list of context-free test cases 
 * Request URL
